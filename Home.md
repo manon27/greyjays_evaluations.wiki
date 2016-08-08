@@ -1,8 +1,8 @@
 # Application d'évaluation (club des grey jays)
 
 ## Introduction
-L'application est à destination des coachs de Baseball qui souhaitent évaluer la performance de leurs joueurs, et à destination des joueuses et joueurs qui souhaitent connaître leurs axes d'amélioration.
-Le joueur (ou la joueuse) réalise une action sur une position et la mesure de sa performance est enregistrée.
+L'application est à destination des coachs de Baseball qui souhaitent évaluer la performance de leurs joueur(se)s, et à destination des joueur(se)s qui souhaitent connaître leurs axes d'amélioration.
+Le joueur(se) réalise une action sur une position et la mesure de sa performance est enregistrée.
 
 ## Description des entités
 ### Données communes
@@ -38,9 +38,16 @@ La performance définit le niveau atteint pour une action.
 * libellé
 
 ### Résultat
-Le résultat est l'évaluation de la performance du joueur sur une position. Une distinction est réalisée entre les résultats enregistrés en match et ceux enregistrés en entraînement. Un horodatage du résultat est à enregistrer, car il peut y avoir plusieurs résultats pour le même joueur, sur la même action et la même position sur le même match : il faut donc une date d'enregistrement précise du résultat.
-* référence du joueur
+Le résultat est l'évaluation de la performance du joueur(se) sur une position. Une distinction est réalisée entre les résultats enregistrés en match et ceux enregistrés en entraînement. Un horodatage du résultat est à enregistrer, car il peut y avoir plusieurs résultats pour le même joueur(se), sur la même action et la même position sur le même match : il faut donc une date d'enregistrement précise du résultat.
+* référence du joueur(se)
 * référence de la performance
 * date de la réalisation
 * en entraînement ou en match
 
+## Description des fonctionnalités
+
+### Pour le coach
+
+### Pour le joueur(se)
+
+### Pour l'évaluateur

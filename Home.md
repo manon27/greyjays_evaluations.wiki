@@ -1,4 +1,4 @@
-# Wiki de l'application d'évaluation (club des grey jays)
+# Application d'évaluation (club des grey jays)
 
 ## Introduction
 L'application est à destination des coachs de baseball qui souhaitent évaluer la performance de leurs joueurs, et à destination des joueuses et joueurs qui souhaitent connaître leurs axes d'amélioration.

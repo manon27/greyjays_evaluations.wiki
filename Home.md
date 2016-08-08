@@ -17,6 +17,7 @@ C'est la personne qui va faire l'objet de l'évaluation.
 * date de naissance
 * taille
 * poids
+
 Le triplet (nom, prénom, date de naissance) doit être unique.
 
 ### Position

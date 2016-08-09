@@ -36,13 +36,16 @@ La performance définit le niveau atteint pour une action.
 * référence de l'action
 * niveau de performance
 * libellé
+* valeur mini
+* valeur maxi
 
 ### Résultat
 Le résultat est l'évaluation de la performance du joueur(se) sur une position. Une distinction est réalisée entre les résultats enregistrés en match et ceux enregistrés en entraînement. Un horodatage du résultat est à enregistrer, car il peut y avoir plusieurs résultats pour le même joueur(se), sur la même action et la même position sur le même match : il faut donc une date d'enregistrement précise du résultat.
 * référence du joueur(se)
-* référence de la performance
+* référence de l'action
 * date de la réalisation
 * en entraînement ou en match
+* valeur de la performance
 
 ## Description des fonctionnalités
 

@@ -41,7 +41,7 @@ La performance définit le niveau atteint pour une action.
 * valeur maxi (obligatoire)
 
 ### Résultat
-Le résultat est l'évaluation de la performance du joueur(se) sur une position. Une distinction est réalisée entre les résultats enregistrés en match et ceux enregistrés en entraînement. Un horodatage du résultat est à enregistrer, car il peut y avoir plusieurs résultats pour le même joueur(se), sur la même action et la même position sur le même match : il faut donc une date d'enregistrement précise du résultat.
+Le résultat est l'évaluation de la performance du joueur(se) sur une action. Une distinction est réalisée entre les résultats enregistrés en match et ceux enregistrés en entraînement. Un horodatage du résultat est à enregistrer, car il peut y avoir plusieurs résultats pour le même joueur(se), sur la même action sur le même match : il faut donc une date d'enregistrement précise du résultat.
 * référence du joueur(se) (obligatoire)
 * référence de l'action (obligatoire)
 * date de la réalisation (obligatoire)
@@ -50,8 +50,15 @@ Le résultat est l'évaluation de la performance du joueur(se) sur une position.
 
 ## Description des fonctionnalités
 
-### Pour le coach
+### Pour le coach (admin)
+* Création, modification, suppression, liste et détail d'une position
+* Création, modification, suppression, liste et détail d'une action
+* Création, modification, suppression, liste et détail d'un joueur
+* Création, modification, suppression, liste et détail d'une performance
+* Création, modification, suppression, liste et détail d'un résultat
 
 ### Pour le joueur(se)
+* Détail de ses statistiques
 
 ### Pour l'évaluateur
+* Création, liste et détail d'un résultat

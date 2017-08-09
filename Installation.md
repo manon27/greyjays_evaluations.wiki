@@ -5,14 +5,23 @@
 * MySQL 5.7.11
 * Apache 2.4.18
 
-### Fichiers
-Utiliser le fichier api.php dans le dossier server du projet et le placer dans un dossier gj_evaluations situé dans le root du serveur web.
-
-Apache >> www >> gj_evaluations >> api.php | qui est accessible par http://localhost/gj_evaluations/api.php **(URL_API)**
+### Configuration Apache
+Activer le module headers_module (httpd.conf)
+Modifier dans le fichier de configuration du virtual host (httpd-vhosts.conf)
+* la configuration du document root
+DocumentRoot C:/pathtofolder_greyjays_evaluations
+* l'autorisation des CORS
+	Header always set Access-Control-Allow-Origin "*"
+	Header always set Access-Control-Allow-Methods "POST, PUT, GET, DELETE, OPTIONS"
+	Header always set Access-Control-Allow-Headers "Content-Type"
+Redémarrer Apache
+Placer les credentials dans server/conf.php
+Adapater la variable RESOURCE_URL dans src/app/index.constant.js (http://localhost/server/index.php/)
 
 ### Base de données
 * Ajouter une base gj_evaluation
 * Ajouter les tables à l'aide des scripts sql
+* Ajouter un utilisateur pour le compte admin
 
 Attention à l'encodage : utiliser utf8_general_gi
 
